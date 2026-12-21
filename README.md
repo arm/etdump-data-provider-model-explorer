@@ -7,6 +7,10 @@ SPDX-License-Identifier: Apache-2.0
 
 The ETDump data provider overlays runtime profiling data from `.etdp` / ETDump files onto graphs produced by the ETRecord adapter.
 
+## Requirements
+
+- Python >=3.10, <3.15
+
 ## Usage
 
 1. Launch Model Explorer with the ETRecord adapter and ETDump data provider enabled.
