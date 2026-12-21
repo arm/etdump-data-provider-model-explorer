@@ -38,6 +38,12 @@ test_patterns = [
   "**/spec_*.*",
 ]
 
+# Assertions are test expectations, not production input validation.
+[[triage]]
+match.rules = ["bandit:B101"]
+match.file_patterns = ["src/etdump_data_provider_model_explorer/tests/**"]
+set.ignored = true
+
 [smells]
 mode = "comment"
 
